@@ -312,23 +312,13 @@ function adminLogin(){
     let admin =
         document.getElementById("adminName").value;
 
-    let password =
-        document.getElementById(
-            "adminPassword"
-        ).value;
+    document.getElementById("adminLoginBox")
+        .style.display = "none";
 
-    if(password !== "1234"){
-
-        alert("비밀번호가 틀렸습니다.");
-
-        return;
-
-    }
-    
     document.getElementById("adminPage")
         .style.display = "block";
 
-loadData();
+    loadData();
 
     alert(admin + " 관리자님 환영합니다.");
 
@@ -420,7 +410,7 @@ const employees = [
     {name:"박종희", dept:"보상관리부"},
     {name:"임정은", dept:"보상관리부"},
     {name:"최기훈", dept:"보상관리부"},
-    {name:"정에스더, dept:"보상관리부"},
+    {name:"정에스더", dept:"보상관리부"},
 
     {name:"오인환", dept:"공사관리부"},
     {name:"천병희", dept:"공사관리부"},
